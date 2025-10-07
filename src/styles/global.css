@@ -22,5 +22,20 @@
 
     --font-title: "David Libre", serif;
     --font-body: "Inter", sans-serif;
+}
 
+.btn-secundary, .btn-primary{
+    padding: 12px 30px;
+    color: var(--color-secondary-white);
+    border-radius: 15px 3px;
+    text-decoration: none;
+    font-family: var(--font-title);
+}
+
+.btn-secundary{
+    background-color: var(--color-secondary-dark);
+}
+
+.btn-primary{
+    background-color: var(--color-primary-orange);
 }
