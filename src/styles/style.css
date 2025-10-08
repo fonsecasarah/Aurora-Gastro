@@ -19,7 +19,7 @@ header{
     font-family: var(--font-body);
 }
 
-.btn-header{
+.btn-header {
     background-color: var(--color-primary-orange);
     padding: 12px 30px;
     border-radius: 15px 3px;
