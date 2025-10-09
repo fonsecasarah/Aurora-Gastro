@@ -1,13 +1,13 @@
 @import url('./global.css');
 
-header{
+header {
     display: flex;
-    justify-content: space-around; 
+    justify-content: space-around;
     align-items: center;
     padding: 20px 0px;
 }
 
-.nav-header ul{
+.nav-header ul {
     display: flex;
     list-style: none;
     gap: 30px;
@@ -23,13 +23,13 @@ header{
     background-color: var(--color-primary-orange);
     padding: 12px 30px;
     border-radius: 15px 3px;
-    color: var( --color-secondary-white);
+    color: var(--color-secondary-white);
     text-decoration: none;
     font-family: var(--font-title);
     font-size: var(--font-button-size);
 }
 
-main{
+main {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -37,23 +37,23 @@ main{
     padding: 60px 0px;
 }
 
-.content-main{
+.content-main {
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
 
-h1{
+h1 {
     font-size: var(--font-headline-h1-size);
     font-family: var(--font-title);
     width: 562px;
 }
 
-.highlighted-word{
-     color:var(--color-primary-orange);
+.highlighted-word {
+    color: var(--color-primary-orange);
 }
 
-.content-main p{
+.content-main p {
     font-size: var(--font-body-size);
     color: var(--color-secondary-l-gray);
     font-family: var(--font-body);
@@ -61,25 +61,26 @@ h1{
     line-height: 30px;
 }
 
-.container-btn-main{
+.container-btn-main {
     display: flex;
     gap: 20px;
 }
 
-.section-differences{
+.section-differences {
     display: flex;
     flex-direction: column;
     align-items: center;
     background-color: var(--color-primary-orange-10);
-    padding: 60px 0px; 
-    gap: 40px;  
-}
-.differences-cards-container{
-    display: flex;
-    gap: 70px;  
+    padding: 60px 0px;
+    gap: 40px;
 }
 
-.differences-card{
+.differences-cards-container {
+    display: flex;
+    gap: 70px;
+}
+
+.differences-card {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -90,21 +91,21 @@ h1{
     text-align: center;
 }
 
-.differences-card h3{
+.differences-card h3 {
     font-family: var(--font-title);
     font-size: var(--font-headline-h3-size);
     width: 181px;
-    
+
 }
 
-.differences-card p{
+.differences-card p {
     width: 227px;
     font-family: var(--font-body);
     color: var(--color-secondary-l-gray);
     line-height: 30px;
 }
 
-.section-chef{
+.section-chef {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -116,21 +117,21 @@ h1{
     display: flex;
     flex-direction: column;
     gap: 25px;
-} 
+}
 
-.content-chef h2{
+.content-chef h2 {
     width: 433px;
     line-height: 60px;
 }
 
-.content-chef p{
+.content-chef p {
     font-family: var(--font-body);
     color: var(--color-secondary-l-gray);
     width: 503px;
     line-height: 30px;
 }
 
-.section-featured-dishes{
+.section-featured-dishes {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -142,11 +143,11 @@ h1{
 .container-cards-dishes {
     display: flex;
     justify-content: center;
-    gap: 25px;   
+    gap: 25px;
     padding-top: 101px;
 }
 
-.card-dishes{
+.card-dishes {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -161,21 +162,45 @@ h1{
     position: relative;
 }
 
-.card-dishes img{
+.card-dishes img {
     position: absolute;
     top: -101px;
 }
 
-.card-dishes h3{
+.card-dishes h3 {
     font-size: var(--font-headline-h3-size);
     font-family: var(--font-title);
     width: 174px;
 }
 
-.card-dishes p{
+.card-dishes p {
     font-family: var(--font-body);
     line-height: 30px;
     color: var(--color-secondary-l-gray);
     width: 271px;
+}
 
+.section-our-environments {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 60px;
+}
+
+.container-environments {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.container-environments-left{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.container-environments-left div{
+    display: flex;
+    gap: 29px;
 }
