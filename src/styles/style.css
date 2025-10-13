@@ -322,3 +322,74 @@ form button{
     width: 90%;
     height: 60vh;
 }
+
+footer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px 0px;
+}
+
+.footer-copyright{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.Copyright{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-family: var(--font-body);
+    font-size: var(--font-body-size);
+}
+
+.footer-socials{
+    display: flex;
+    gap: 15px;
+
+}
+
+.social-icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 7px;
+    background-color: var(--color-secondary-l-gray);
+    border-radius: 50%;
+    transition: 0,3s;
+}
+
+.social-icons:hover{
+    background-color: var(--color-primary-orange);
+    transform: translateY(-10px);
+}
+
+.container-footer-navegation{
+    display: flex;
+    gap: 80px;
+}
+
+.footer-navegation{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-navegation h2{
+    font-family: var(--font-title);
+    font-size: var(--font-headline-h3-size);
+}
+
+.footer-navegation ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style: none;
+}
+
+.footer-navegation ul li a{
+    text-decoration: none;
+    color: var(--color-secondary-dark);
+    font-family: var(--font-body);
+}
